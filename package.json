@@ -14,6 +14,10 @@
   },
   "private": true,
   "scripts": {
+    "predev": "node scripts/copy-pyodide.mjs",
+    "prebuild": "node scripts/copy-pyodide.mjs",
+    "prestart": "node scripts/copy-pyodide.mjs",
+    "test:python": "node scripts/test-python-trace.mjs",
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
@@ -22,6 +26,7 @@
   },
   "dependencies": {
     "next": "16.1.1",
+    "pyodide": "0.27.7",
     "react": "19.2.3",
     "react-dom": "19.2.3"
   },

@@ -17,6 +17,8 @@ export const TOPICS_CONFIG: TopicConfig[] = [
     { id: '3', slug: 'functions', title: 'Functions', category: 'logic-building', difficulty: 'Beginner', status: 'active' },
     { id: '4', slug: 'recursion', title: 'Recursion', category: 'logic-building', difficulty: 'Intermediate', status: 'active' },
 
+    { id: '14', slug: 'python', title: 'Python Programming', category: 'logic-building', difficulty: 'Beginner', status: 'active' },
+
     // Data Structures topics
     { id: '5', slug: 'arrays', title: 'Arrays', category: 'data-structures', difficulty: 'Beginner', status: 'active' },
     { id: '6', slug: 'linked-lists', title: 'Linked Lists', category: 'data-structures', difficulty: 'Beginner', status: 'active' },

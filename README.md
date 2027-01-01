@@ -88,3 +88,11 @@ VB Visual is free and always will be. If it helped you learn something, you can 
 ## License
 
 [MIT](LICENSE) © Vamsi Bhavani
+
+## Python programming workspace
+
+Open **Python** in the navigation or **Python Programming** under Logic Building. The code editor and per-step output are on the left; the execution timeline, variable memory, arrays/dictionaries, and call stack are on the right. Select an example (merge sort, bubble sort, binary search, factorial, frequency dictionary), or edit your own Python program.
+
+Run the code, then use Previous/Next, Play/Pause, the timeline slider, or the speed control. Events come from Python's `sys.settrace`; line events show state **before** that line executes, and return events show function results. The browser runs genuine Python through a pinned Pyodide WebAssembly interpreter in a cancellable worker. The runtime is copied from npm during `predev`, `prebuild`, and `prestart`; no backend or API key is required. Once installed, Python runtime assets are served locally. Standard-library programs and prerecorded `input()` values are supported. External packages aren't bundled. Run only trusted code; traces are limited to 600 events, 8,000 output characters, and a 12-second execution timeout.
+
+Run `npm run test:python` to exercise the actual Python trace engine.

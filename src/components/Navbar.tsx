@@ -25,6 +25,7 @@ export const Navbar = () => {
 
     const navLinks = [
         { href: "/", label: "Home" },
+        { href: "/python", label: "Python" },
         { href: "/subjects/logic-building", label: "Logic Building" },
         { href: "/subjects/data-structures", label: "Data Structures" },
     ];
